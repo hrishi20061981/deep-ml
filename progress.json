@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:56:40.025Z",
+  "generated_at": "2026-12-07T07:55:32.298Z",
   "items": {
     "lab:3d26c3f9-cb73-4ab1-bc4d-86cfab2af6d1": {
       "kind": "lab",
@@ -189,6 +189,17 @@
       "path": "math/0034-least-squares-and-the-normal-equations",
       "first_solved_at": "2026-12-06T18:56:38.160Z",
       "last_pushed_at": "2026-12-06T18:56:38.160Z"
+    },
+    "math:24": {
+      "kind": "math",
+      "id": "24",
+      "title": "Information Theory: Entropy",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/24",
+      "path": "math/0024-information-theory-entropy",
+      "first_solved_at": "2026-10-31T06:06:00.897Z",
+      "last_pushed_at": "2026-10-31T06:06:00.897Z"
     }
   }
 }
