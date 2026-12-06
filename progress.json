@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:55:32.298Z",
+  "generated_at": "2026-12-07T07:55:35.444Z",
   "items": {
     "lab:3d26c3f9-cb73-4ab1-bc4d-86cfab2af6d1": {
       "kind": "lab",
@@ -200,6 +200,19 @@
       "path": "math/0024-information-theory-entropy",
       "first_solved_at": "2026-10-31T06:06:00.897Z",
       "last_pushed_at": "2026-10-31T06:06:00.897Z"
+    },
+    "intuition:the-shadow": {
+      "kind": "intuition",
+      "id": "the-shadow",
+      "title": "The shadow",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/the-shadow",
+      "path": "intuition/the-shadow-the-shadow",
+      "first_solved_at": "2026-12-06T08:10:56.489Z",
+      "last_pushed_at": "2026-12-06T08:10:56.489Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
