@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:55:35.444Z",
+  "generated_at": "2026-12-07T07:55:37.893Z",
   "items": {
     "lab:3d26c3f9-cb73-4ab1-bc4d-86cfab2af6d1": {
       "kind": "lab",
@@ -199,7 +199,7 @@
       "url": "https://www.deep-ml.com/math-problems/24",
       "path": "math/0024-information-theory-entropy",
       "first_solved_at": "2026-10-31T06:06:00.897Z",
-      "last_pushed_at": "2026-10-31T06:06:00.897Z"
+      "last_pushed_at": "2026-12-07T07:55:37.890Z"
     },
     "intuition:the-shadow": {
       "kind": "intuition",
