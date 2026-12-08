@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**30** solved · 10 problems · 1 labs · 10 math · 9 intuition
+**31** solved · 11 problems · 1 labs · 10 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-12-04 | [solution](problems/0001-matrix-vector-dot-product) |
 | [Recursive Least Squares for Simple Linear Regression](https://www.deep-ml.com/problems/1820) | easy | 2026-12-07 | [solution](problems/1820-recursive-least-squares-for-simple-linear-regression) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-07 | [solution](problems/0002-transpose-of-a-matrix) |
+| [Chain Rule for Composite Functions](https://www.deep-ml.com/problems/214) | medium | 2026-12-08 | [solution](problems/0214-chain-rule-for-composite-functions) |
 | [Linear Regression - Power Grid Optimization](https://www.deep-ml.com/problems/92) | medium | 2026-12-07 | [solution](problems/0092-linear-regression-power-grid-optimization) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-04 | [solution](problems/0009-matrix-times-matrix) |
 
